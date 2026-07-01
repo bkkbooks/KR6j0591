@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR6j0591/v1
+canonical_location: https://kanripo.org/bkk/KR6j0591/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 六門陀羅尼經論
+  identifiers:
+    alt_id:
+    - T21n1361
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1361.xml
+    old_id: T21n1361
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0591_000.yaml, hash: 'sha256:11d01b4f2c2d05b03ca01a529eae148e2b22d8168d5cd9c5cb476c8fb60a8181'}
+  - {seq: 1, filename: KR6j0591_001.yaml, hash: 'sha256:f98227cb64805cd1577a46103eaeb6e4553baa362c33dd9d66a3b4622989f665'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0591_001.markers.yaml, hash: 'sha256:493eba4bff7d89d106f7d40b0efd959e48d2f18fe2b39f34cf0c3de970c48562'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0591_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4834
+  label: 六門陀羅尼經論附廣釋
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6j0591_T_001-mulu-1
+    span:
+    - body
+    - 769
+    - 769
+  label: 六門陀羅尼經論廣釋
+  type: mulu
+  level: 1
+hash: sha256:69471b8c97a04825e5ad953a02a9062ac9357d61f17e56d65af7392c246641bf
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
