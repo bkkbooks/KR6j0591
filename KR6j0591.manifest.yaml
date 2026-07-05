@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0591_000.yaml, hash: 'sha256:11d01b4f2c2d05b03ca01a529eae148e2b22d8168d5cd9c5cb476c8fb60a8181'}
-  - {seq: 1, filename: KR6j0591_001.yaml, hash: 'sha256:f98227cb64805cd1577a46103eaeb6e4553baa362c33dd9d66a3b4622989f665'}
+  - {seq: 1, filename: KR6j0591_001.yaml, hash: 'sha256:bfa39aa1e52426f4aabcdcd45084e4420e598be1febe19776e98fa03aeb9f278'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0591_001.markers.yaml, hash: 'sha256:493eba4bff7d89d106f7d40b0efd959e48d2f18fe2b39f34cf0c3de970c48562'}
+  - {seq: 0, role: markers, filename: assets/KR6j0591_000.markers.yaml, hash: 'sha256:9a2179d32945104c9a3ac794983011c3123c4c6e5df0eabb082c8395ef610a2e'}
+  - {seq: 1, role: markers, filename: assets/KR6j0591_001.markers.yaml, hash: 'sha256:d62397a8f843a3df9b3b89ad9271419abec692d2d1706f53fb9cb733d2f263ad'}
 table_of_contents:
 - ref:
     seq: 1
@@ -46,7 +47,4 @@ table_of_contents:
   label: 六門陀羅尼經論廣釋
   type: mulu
   level: 1
-hash: sha256:69471b8c97a04825e5ad953a02a9062ac9357d61f17e56d65af7392c246641bf
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:fe212f4a3ac882441b3ca6ea75104ee2e9932805934256439ec23f4c78d84d61
