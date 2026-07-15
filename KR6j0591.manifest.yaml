@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0591/v1
 canonical_location: https://kanripo.org/bkk/KR6j0591/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 六門陀羅尼經論
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0591_000.yaml, hash: 'sha256:11d01b4f2c2d05b03ca01a529eae148e2b22d8168d5cd9c5cb476c8fb60a8181'}
-  - {seq: 1, filename: KR6j0591_001.yaml, hash: 'sha256:bfa39aa1e52426f4aabcdcd45084e4420e598be1febe19776e98fa03aeb9f278'}
+  - {seq: 1, filename: KR6j0591_001.yaml, hash: 'sha256:13d240e27d6405909b330d81693c46cd6370b8a29aec6c8530dfd8ff5263a63b'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0591_000.markers.yaml, hash: 'sha256:9a2179d32945104c9a3ac794983011c3123c4c6e5df0eabb082c8395ef610a2e'}
-  - {seq: 1, role: markers, filename: assets/KR6j0591_001.markers.yaml, hash: 'sha256:d62397a8f843a3df9b3b89ad9271419abec692d2d1706f53fb9cb733d2f263ad'}
+  - {seq: 1, role: markers, filename: assets/KR6j0591_001.markers.yaml, hash: 'sha256:3bdf03c0a8669b91641d5759e31e0ef38e4f91e6aaf832cfa70bed8f8124d905'}
 table_of_contents:
 - ref:
     seq: 1
@@ -47,4 +47,7 @@ table_of_contents:
   label: 六門陀羅尼經論廣釋
   type: mulu
   level: 1
-hash: sha256:fe212f4a3ac882441b3ca6ea75104ee2e9932805934256439ec23f4c78d84d61
+hash: sha256:e1be8b9e143a22a87f3aea58fd8c4b3874be35a9b2a07d345b0ef421f8e4e8e8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
